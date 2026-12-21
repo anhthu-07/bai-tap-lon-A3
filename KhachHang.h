@@ -1,4 +1,4 @@
-// Thanh vien 3 - Vu Cam Tu: lop KhachHang
+// lop KhachHang
 #ifndef KHACHHANG_H
 #define KHACHHANG_H
 
