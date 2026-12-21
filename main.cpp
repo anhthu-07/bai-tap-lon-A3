@@ -1,7 +1,6 @@
-// Thanh vien 5 - Phung Thi Kim Dung: menu chinh, noi cac chuc nang
 #include <iostream>
 #include "NhapLieu.h"
-#include "../4_NguyenCamTu/QuanLyTour.h"
+#include"KhachHang.h
 
 using namespace std;
 
