@@ -4,8 +4,8 @@
 
 #include <ostream>
 #include <string>
-#include "../3_VuCamTu/KhachHang.h"
-#include "../1_NguyenAnhThu/GoiTour.h"
+#include "KhachHang.h"
+#include "GoiTour.h"
 
 class HopDongTour {
 private:
