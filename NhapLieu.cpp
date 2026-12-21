@@ -2,7 +2,7 @@
 #include <cstdlib>
 #include <iostream>
 #include <sstream>
-#include "../3_VuCamTu/KhachHang.h"
+#include"KhachHang.h"
 
 using namespace std;
 
