@@ -1,6 +1,6 @@
 #include <iostream>
 #include "NhapLieu.h"
-#include"KhachHang.h
+#include"KhachHang.h"
 
 using namespace std;
 
