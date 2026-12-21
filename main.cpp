@@ -1,7 +1,7 @@
 #include <iostream>
 #include "NhapLieu.h"
 #include"KhachHang.h"
-
+#include "QuanLyTour.h"
 using namespace std;
 
 void hienThiMenu() {
