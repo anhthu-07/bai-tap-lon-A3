@@ -1,4 +1,4 @@
-// Thanh vien 3 - Vu Cam Tu: Factory khoi tao cac loai dich vu
+// Factory khoi tao cac loai dich vu
 #ifndef THANHPHANFACTORY_H
 #define THANHPHANFACTORY_H
 
