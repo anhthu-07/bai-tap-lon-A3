@@ -5,8 +5,8 @@
 #include <memory>
 #include <string>
 #include <vector>
-#include "../1_NguyenAnhThu/ThanhPhanTour.h"
-#include "../1_NguyenAnhThu/GoiTour.h"
+#include "ThanhPhanTour.h"
+#include "GoiTour.h"
 #include "HopDongTour.h"
 
 class QuanLyTour {
