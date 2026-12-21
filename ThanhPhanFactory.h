@@ -4,7 +4,7 @@
 
 #include <memory>
 #include <string>
-#include "..ThanhPhanTour.h"
+#include "ThanhPhanTour.h"
 
 struct ThongTinDichVu {
     int loai = 0; // 1: VeMayBay, 2: KhachSan, 3: VeThamQuan, 4: VeXeKhach
