@@ -1,4 +1,3 @@
-// Thanh vien 5 - Phung Thi Kim Dung: nhap lieu an toan (getline + stringstream)
 #ifndef NHAPLIEU_H
 #define NHAPLIEU_H
 
