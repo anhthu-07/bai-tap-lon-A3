@@ -1,9 +1,9 @@
 #include "QuanLyTour.h"
 #include <iomanip>
 #include <iostream>
-#include "../5_PhungThiKimDung/NhapLieu.h"
-#include "../3_VuCamTu/ThanhPhanFactory.h"
-#include "../3_VuCamTu/KhachHang.h"
+#include "NhapLieu.h"
+#include "ThanhPhanFactory.h"
+#include "KhachHang.h"
 
 using namespace std;
 
