@@ -1,8 +1,8 @@
 #include "ThanhPhanFactory.h"
-#include "..VeMayBay.h"
-#include "..KhachSan.h"
-#include "..VeThamQuan.h"
-#include "..VeXeKhach.h"
+#include "VeMayBay.h"
+#include "KhachSan.h"
+#include "VeThamQuan.h"
+#include "VeXeKhach.h"
 
 using namespace std;
 
