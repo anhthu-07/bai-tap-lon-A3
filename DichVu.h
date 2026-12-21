@@ -3,7 +3,7 @@
 #define DICHVU_H
 
 #include <string>
-#include "../ThanhPhanTour.h"
+#include "ThanhPhanTour.h"
 
 class DichVu : public ThanhPhanTour {
 protected:
