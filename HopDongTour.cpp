@@ -1,6 +1,7 @@
 #include "HopDongTour.h"
 #include <iomanip>
 
+  
 using namespace std;
 
 HopDongTour::HopDongTour(const string& maHD, const KhachHang& kh,
