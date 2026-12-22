@@ -23,6 +23,7 @@ string NhapLieu::nhapChuoi(const string& thongBao) {
         return s.substr(dau, cuoi - dau + 1);
     }
 }
+
 int NhapLieu::nhapSoNguyen(const string& thongBao, int minVal, int maxVal) {
     while (true) {
         string line = nhapChuoi(thongBao);
