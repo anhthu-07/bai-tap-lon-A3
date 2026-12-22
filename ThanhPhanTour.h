@@ -9,7 +9,7 @@ protected:
     std::string ma;
     std::string ten;
 
-    ThanhPhanTour(const std::string& ma, const std::string& ten);
+      ThanhPhanTour(const std::string& ma, const std::string& ten);
 
 public:
     virtual ~ThanhPhanTour() = default;
