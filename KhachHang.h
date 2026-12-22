@@ -1,7 +1,6 @@
 // lop KhachHang
 #ifndef KHACHHANG_H
 #define KHACHHANG_H
-
 #include <string>
 
 class KhachHang {
