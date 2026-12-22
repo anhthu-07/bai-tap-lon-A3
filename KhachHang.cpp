@@ -12,7 +12,6 @@ bool KhachHang::sdtHopLe(const std::string& sdt) {
     }
     return true;
 }
-
 std::string KhachHang::getHoTen() const { return hoTen; }
 std::string KhachHang::getSoDienThoai() const { return soDienThoai; }
 std::string KhachHang::getDiaChi() const { return diaChi; }
