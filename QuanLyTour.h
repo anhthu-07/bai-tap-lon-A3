@@ -2,6 +2,7 @@
 #ifndef QUANLYTOUR_H
 #define QUANLYTOUR_H
 
+
 #include <memory>
 #include <string>
 #include <vector>
@@ -22,6 +23,7 @@ private:
     void lietKeGoiGoc() const;
     void themDichVuRoiVaoGoi(int idxDich);
     void chuyenGoiConVaoGoi(int idxDich);
+
 
 public:
     void taoDichVu();
