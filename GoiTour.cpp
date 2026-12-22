@@ -78,4 +78,5 @@ void GoiTour::inCay(int cap) const {
     }
 }
 
-bool GoiTour::rong() const { return thanhPhan.empty(); }
+bool GoiTour::rong() const { return thanhPhan.empty(); 
+}
