@@ -1,6 +1,5 @@
 #ifndef NHAPLIEU_H
 #define NHAPLIEU_H
-
 #include <string>
 
 class NhapLieu {
