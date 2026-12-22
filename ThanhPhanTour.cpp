@@ -11,7 +11,7 @@ bool ThanhPhanTour::chuaMa(const std::string& maCanTim) const {
 }
 
 bool ThanhPhanTour::operator==(const ThanhPhanTour& other) const {
-    return ma == other.ma;
+      return ma == other.ma;
 }
 
 bool ThanhPhanTour::operator<(const ThanhPhanTour& other) const {
