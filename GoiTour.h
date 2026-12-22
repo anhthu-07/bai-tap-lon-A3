@@ -9,7 +9,7 @@
 
 class GoiTour : public ThanhPhanTour {
 private:
-    std::vector<std::unique_ptr<ThanhPhanTour>> thanhPhan;
+      std::vector<std::unique_ptr<ThanhPhanTour>> thanhPhan;
 
 public:
     static const int NGUONG_GIAM_NHOM = 10;      // tu 10 khach tro len
