@@ -6,7 +6,7 @@
 using namespace std;
 
 GoiTour::GoiTour(const string& ma, const string& ten)
-    : ThanhPhanTour(ma, ten) {}
+       : ThanhPhanTour(ma, ten) {}
 
 double GoiTour::tyLeGiamNhom(int soKhach) {
     return (soKhach >= NGUONG_GIAM_NHOM) ? TY_LE_GIAM_NHOM : 0.0;
