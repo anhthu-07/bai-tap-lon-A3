@@ -20,7 +20,7 @@ string NhapLieu::nhapChuoi(const string& thongBao) {
             continue;
         }
         size_t cuoi = s.find_last_not_of(" \t\r\n");
-        return s.substr(dau, cuoi - dau - 1);
+        return s.substr(dau, cuoi - dau + 1);
     }
 }
 
