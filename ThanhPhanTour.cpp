@@ -7,7 +7,7 @@ std::string ThanhPhanTour::getMa() const { return ma; }
 std::string ThanhPhanTour::getTen() const { return ten; }
 
 bool ThanhPhanTour::chuaMa(const std::string& maCanTim) const {
-    return ma == maCanTim;
+     return ma == maCanTim;
 }
 
 bool ThanhPhanTour::operator==(const ThanhPhanTour& other) const {
