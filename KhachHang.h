@@ -8,7 +8,6 @@ private:
     std::string hoTen;
     std::string soDienThoai;
     std::string diaChi;
-
 public:
     KhachHang(const std::string& hoTen, const std::string& sdt, const std::string& diaChi);
 
