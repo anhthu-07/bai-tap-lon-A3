@@ -1,6 +1,6 @@
 #include "ThanhPhanTour.h"
 
-ThanhPhanTour::ThanhPhanTour(const std::string& ma, const std::string& ten)
+ ThanhPhanTour::ThanhPhanTour(const std::string& ma, const std::string& ten)
     : ma(ma), ten(ten) {}
 
 std::string ThanhPhanTour::getMa() const { return ma; }
